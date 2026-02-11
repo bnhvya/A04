@@ -1,0 +1,27 @@
+﻿Jessica Diaconu                                                                              CART 498 (Winter)
+40248099
+jessicadiaconu@gmail.com
+ 
+
+
+
+
+
+
+Assignment Fourth: Reflexion
+
+
+
+
+
+
+
+
+For this assignment we have builded and rooted a simple AI into the Render webservice then deployed it as a functional simple dream image generator. For this project, we had to implement the Jungian idea (which is an idea of using symbolic elements to analysis the meaning of dreams) into our prompts. Therefore the render would be composed of figures, actions and environment setting. For this first prompt I have written this simple prompt: “A dreamful fantasy garden, butterflies, birds, enchantment, rebirth, infinity, spiral, bloom.” 
+The image below is what it has generated:  
+
+
+A user guide for this web application would follow like this: “write a short summary of your dream, keep note of the important details that stuck with you. Keep it simple and short. Then let the machine generate a vision of your dream!”
+
+
+To conclude this assignment reflection, I have to specify how challenging this assignment was for me. As a none CART student, my knowledge around the python is still new to me. Thanks to our teacher I was able to create the correct files for the Render webservice. I have gained some insights on how to improve my way around python, visual studio and render. Therefore I hope for the next assignments will feel a lot more easier to navigate. There is so much I can improve for this assignment such as avoiding issues with compatibility in between my computer and the applications. Getting more familiar with render issues/errors and how to fix them. I need to get better at understanding word web languages and their meaning. I also learned how detailed it is to create a webservice and how many small details can generate an error. We have to be precises and if there is an issue I have to ask help whenever it is from another human or the internet.
